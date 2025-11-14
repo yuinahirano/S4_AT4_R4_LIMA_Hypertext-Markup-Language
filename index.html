@@ -7,7 +7,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="styles.css">
-
 </head>
 
 <body>
@@ -36,16 +35,14 @@
             
             <!--inserir email-->
             <label for="email">Email:</label>
-            <input type="email" id="email" name="email" placeholder="Ex: user@email.com" required>
+            <input type="email" id="email" name="email" placeholder="Ex: user@email.com" pattern="/[A-Z0-9/.]+@[A-Z0-9]+.[A-Z]{2,4}+.[A-Z]{2,4}/" required>
             
             <!--inserir o telefone-->
             <label for="telefone">Telefone:</label>
             <input type="tel" id="telefone" name="telefone" placeholder="Ex: (xx)xxxxx-xxxx" pattern="^\(\d{2}\)\S\d{4,5}-\d{4}$" title="Seu telefone deve ter 11 dígitos" required>
 
         </fieldset>
-    </form>
-
-    <form method="post">
+    
         <fieldset>
             <legend>Informações profissionais</legend>
 
@@ -61,41 +58,39 @@
             
             <!--selecionar turno de preferencia-->
             <p>Turno de preferência:</p>
-            <label>Manhã</label>
             <input type="radio" id="turno" value="manha" name="turno" required>
-            <label>Tarde</label>
+            <label>Manhã</label><br>
             <input type="radio" id="turno" value="tarde" name="turno" required>
-            <label>Noite</label>
+            <label>Tarde</label><br>
             <input type="radio" id="turno" value="noite" name="turno" required>
+            <label>Noite</label>
 
             <!--selecionar topicos de interesses-->
             <p>Tópicos de interesse</p>
-            <label>Back-end</label>
-            <input type="checkbox" id="backend" value="backend" name="topico_interesse">
-            <label>Front-end</label>
-            <input type="checkbox" id="frontend" value="frontend" name="topico_interesse">
-            <label>HTML</label>
-            <input type="checkbox" id="html" value="html" name="topico_interesse">
+            <input type="checkbox" id="backend" value="backend" name="topico_interesse" required>
+            <label>Back-end</label><br>
+            <input type="checkbox" id="frontend" value="frontend" name="topico_interesse" required>
+            <label>Front-end</label><br>
+            <input type="checkbox" id="html" value="html" name="topico_interesse" required>
+            <label>HTML</label><br>
+            <input type="checkbox" id="BD" value="BD" name="topico_interesse" required>
             <label>Banco de dados</label>
-            <input type="checkbox" id="BD" value="BD" name="topico_interesse">
             
             
         </fieldset>
-    </form>
-
-    <form method="post">
+    
         <fieldset>
             <!--anexar o documento de identidade-->
             <legend>Documento de Identidade</legend>
             <label for="documento">Insira seu documento:</label>
             <input type="file" required>
         </fieldset>
-        
+    
         <!--escrever comentarios-->
         <label for="comentarios">Comentários:</label>
-        <textarea type="coment" id="comentarios" name="comentarios" placeholder="Adicione comentários adicionais..." rows="5" cols="65"> </textarea>
-
+        <textarea type="coment" id="comentarios" name="comentarios" placeholder="Adicione comentários adicionais..." rows="5" cols="65"></textarea>
     </form>
+
     <button type="submit">Enviar</button>
 </body>
 
