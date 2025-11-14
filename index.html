@@ -16,22 +16,72 @@
         <fieldset>
             <legend>Informações pessoais</legend>
             <label>Nome completo:</label>
-            <input type="text" id="nome" name="nome">
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="faixa_etaria">Faixa etária</label>
+            <select id="faixa_etaria" name="faixa_etaria" required>
+                <option value="">Selecione</option>
+                <option value="faixa1">18 à 20 anos</option>
+                <option value="faixa2">21 à 25 anos</option>
+                <option value="faixa3">26 à 30 anos</option>
+                <option value="faixa4">31 à 35 anos</option>
+                <option value="faixa5">36 anos ou mais</option>
+            </select>
 
             <label>Cidade:</label>
-            <input type="text" id="cidade" name="cidade">
+            <input type="text" id="cidade" name="cidade" required>
 
             <label>Email:</label>
-            <input type="email" id="email" name="email" placeholder="Ex: user@email.com">
+            <input type="email" id="email" name="email" placeholder="Ex: user@email.com" required>
 
             <label>Telefone:</label>
-            <input type="tel" id="telefone" name="telefone" placeholder="">
+            <input type="tel" id="telefone" name="telefone" placeholder="Ex: (xx)xxxxx-xxxx" required>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Informações profissionais</legend>
+
+            <label for="area_interesse">Área de interesse:</label>
+            <select id="area_interesse" name="area_interesse" required>
+                <option value="">Selecione</option>
+                <option value="area1">area 1</option>
+                <option value="area2">area 2</option>
+                <option value="area3">area</option>
+            </select>
+
+            <p>Turno preferencial:</p>
+            <label>Manhã</label>
+            <input type="radio" id="turno" value="manha" name="turno" required>
+            <label>Tarde</label>
+            <input type="radio" id="turno" value="tarde" name="turno" required>
+            <label>Noite</label>
+            <input type="radio" id="turno" value="noite" name="turno" required>
+
+            <p>Tópicos de interesse</p>
+            <label></label>
+            <input type="checkbox" id="" value="" name="">
+            <label></label>
+            <input type="checkbox" id="" value="" name="">
+            <label></label>
+            <input type="checkbox" id="" value="" name="">
+            <label></label>
+            <input type="checkbox" id="" value="" name="">
 
 
         </fieldset>
 
+        <fieldset>
+            <legend>Documento de Identidade</legend>
+            <label>Insira seu documento:</label>
+            <input type="file">
+        </fieldset>
+
+        <label>Comentários:</label>
+        <input type="coment" id="comentarios" name="comentarios" placeholder="Adicione comentários adicionais...">
 
     </form>
+    <button type="submit">Enviar</button>
 </body>
 
 </html>
